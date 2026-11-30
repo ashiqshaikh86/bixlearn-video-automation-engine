@@ -1,0 +1,81 @@
+{
+  "story_explainer": {
+    "label": "Story Explainer (purple night / soft 2D)",
+    "reference_video": "Higgsfield preset 1.mp4",
+    "brief_reference": "'What if you stopped sleeping?' - 50 s, file starts with 68cb9699",
+    "best_for": [
+      "pronunciation",
+      "mini_story",
+      "everyday_phrase",
+      "misunderstandings",
+      "stories that unfold in stages"
+    ],
+    "look": "Softly textured flat 2D vector animation. Deep indigo/violet night palette (#1A1040 to #3B2A7A) with a faint starfield, hot-pink (#E84A8A) and coral accents, teal (#2BB59A) secondary. Cosy interior sets (window with city skyline and moon, pink round rug), simple rounded characters, close-ups and cutaways, small rounded label chips that name each stage.",
+    "style_prefix": "Soft textured flat 2D vector animation, vertical 9:16, deep indigo night background with subtle stars, hot-pink and coral accents, rounded friendly shapes, gentle camera moves, clean negative space at the top third for captions.",
+    "negative": "photorealistic, 3D render, live action, text, letters, words, watermark, logo, extra limbs, different dog breed, inconsistent character",
+    "bix_variant": "Flat 2D Bix: tan-and-cream beagle puppy, cream face blaze and belly, dark-brown floppy ears, big glossy black eyes, small dark nose, short cream-tipped tail, rounded chibi proportions. Matches assets/bix_master.png.",
+    "pacing": "One visual idea per 2-4 s; label chips pop in; reveal gets confetti/sunburst; ends on Bix with stacked CTA buttons.",
+    "captions": {
+      "uppercase": false,
+      "size": 74,
+      "color": "#FFFFFF",
+      "highlight": "#E84A8A",
+      "translation_color": "#FFD6E8",
+      "outline": 0,
+      "outline_color": "#1A1040",
+      "shadow": 2,
+      "alignment": 8,
+      "margin_v": 230,
+      "max_words": 5,
+      "max_chars": 26
+    },
+    "overlay": {
+      "size": 52,
+      "text_color": "#FFFFFF",
+      "box_color": "#E84A8A",
+      "box_pad": 14,
+      "y_start": 560,
+      "line_gap": 104
+    }
+  },
+  "bold_what_if": {
+    "label": "Bold What-If (saturated flat / outlined)",
+    "reference_video": "Higgsfield preset 2.mp4",
+    "brief_reference": "'Jumping through Earth' what-if - 60 s, file starts with 3a841686",
+    "best_for": [
+      "quiz",
+      "word_puzzle",
+      "false_friend",
+      "ranking",
+      "A/B choices",
+      "mechanisms shown as diagrams"
+    ],
+    "look": "Saturated flat 2D cartoon with thick dark outlines. Sky blue with white clouds, sunburst ray backgrounds (red, yellow, blue) for big moments, navy (#0C1429) starry panels for diagrams. Large chunky white/yellow type, comparison cards, timelines, and a YES/NO voting screen for the CTA.",
+    "style_prefix": "Bold flat 2D cartoon with thick dark outlines, vertical 9:16, saturated sky blue / sunburst background, simple shapes, punchy snap zooms and pops, clean space in the lower third for big captions.",
+    "negative": "photorealistic, 3D render, soft gradients, live action, text, letters, words, watermark, logo, extra limbs, different dog breed, inconsistent character",
+    "bix_variant": "Outlined 2D Bix: tan-and-cream beagle puppy with thick dark outline, cream face blaze and belly, dark-brown floppy ears, big glossy eyes, pink blush, short cream-tipped tail. Matches assets/bix_master.png.",
+    "pacing": "Fast: a new card, pop or zoom every 1.5-3 s; 1-3 word ALL-CAPS captions; reveal on a sunburst; CTA is a YES/NO or 'Did you like it?' button screen.",
+    "captions": {
+      "uppercase": true,
+      "size": 94,
+      "color": "#FFFFFF",
+      "highlight": "#FFD23F",
+      "translation_color": "#FFD23F",
+      "outline": 8,
+      "outline_color": "#111111",
+      "shadow": 3,
+      "alignment": 2,
+      "margin_v": 470,
+      "max_words": 3,
+      "max_chars": 16
+    },
+    "overlay": {
+      "size": 66,
+      "text_color": "#0C1429",
+      "box_color": "#FFD23F",
+      "box_pad": 18,
+      "y_start": 330,
+      "line_gap": 132
+    }
+  }
+}

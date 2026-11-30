@@ -1,0 +1,26 @@
+# --- too large for GitHub (download / regenerate locally) ---
+engine/models/*.bin
+Sample videos/
+Higgsfield preset *.mp4
+
+# --- generated working files (large media + account-specific URLs) ---
+episodes/
+voice_samples/
+data/engine.db
+data/batches/
+tracker/*.csv
+tracker/dashboard.html
+
+# --- finished outputs: thumbnails + descriptions are committed, videos are not (50-100 MB each) ---
+Outputs/Videos/*.mp4
+
+# --- local machine settings ---
+.claude/settings.local.json
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# --- stray uploads (copies live in assets/) ---
+/0f9ffbe3-*.png
+/e87f65b7-*_resize.jpg

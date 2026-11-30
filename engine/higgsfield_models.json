@@ -1,0 +1,169 @@
+{
+  "updated": "2026-11-30",
+  "source": "higgsfield CLI 1.2.2 - `model get` + `generate cost` (estimates, 9:16)",
+  "access": {
+    "cli": "npx -y -p @higgsfield/cli higgsfield",
+    "workspace": "run `higgsfield workspace list` then `higgsfield workspace set <id>` once per machine"
+  },
+  "notes": [
+    "The website's one-click explainer is not exposed to the CLI. Higgsfield's own skill (higgsfield-faceless-video, illustrated explainer) builds it from blocks: style key image -> per-block narration (seed_audio) -> per-block silent background clip -> local assembly (+ optional music bed). Do not call explainer_video / video_explainer.",
+    "`preset resolve video-explainer <id>` currently fails server-side ('could not fetch media url'); use the frames in assets/references/ (extracted from the two Higgsfield preset videos) as style references instead.",
+    "Video durations: whole seconds 4-15, cost is linear per second.",
+    "Estimates can differ from real charges (seed_audio: est 0.6, charged 0.8). Log the real charge from `higgsfield account transactions`."
+  ],
+  "video": [
+    {
+      "id": "seedance_2_0_mini",
+      "credits_per_second": 1,
+      "durations": "4-15",
+      "resolution": "480p|720p",
+      "image_refs": 9,
+      "native_audio_param": "generate_audio (set false - narration comes from seed_audio)",
+      "notes": "cheapest; 720p upscaled to 1080x1920 by the assembler"
+    },
+    {
+      "id": "grok_video_v15_lite",
+      "credits_per_second": 1,
+      "durations": "check model get",
+      "notes": "cheapest tier, untested"
+    },
+    {
+      "id": "kling3_0_turbo",
+      "credits_per_second": 1.5,
+      "notes": "untested"
+    },
+    {
+      "id": "wan3_0",
+      "credits_per_second": 1.5,
+      "notes": "untested"
+    },
+    {
+      "id": "minimax_h3",
+      "credits_per_second": 2,
+      "durations": "4-15",
+      "resolution": "2K",
+      "image_refs": true,
+      "notes": "Higgsfield's recommended explainer background model; silent"
+    },
+    {
+      "id": "seedance_2_0",
+      "credits_per_second": 4.5,
+      "notes": "premium"
+    }
+  ],
+  "audio": [
+    {
+      "id": "seed_audio",
+      "credits_per_line": 0.8,
+      "params": "--prompt <line> --voice-id <id> --voice-type preset|element, speech_rate, format wav",
+      "use": "narration, one take per beat",
+      "note": "generate cost estimates 0.6 but the account is charged 0.8 per take (transactions, 2026-11-30)"
+    },
+    {
+      "id": "sonilo_music",
+      "credits": 4.38,
+      "per": "70 s track",
+      "params": "--duration <s> --prompt <description>",
+      "use": "optional instrumental music bed (one per episode)"
+    }
+  ],
+  "voices_sampled": {
+    "note": "Test line (22 words) rendered with seed_audio; files in voice_samples/. Sample-video narrator measured at ~120-133 Hz (male, mid-low).",
+    "voices": [
+      {
+        "name": "Daisy",
+        "id": "032386ec-491b-5bdc-81ac-49e9a6a2c89d",
+        "type": "preset",
+        "gender": "female",
+        "age": "young",
+        "pitch_hz": 216,
+        "pace_wpm": 136
+      },
+      {
+        "name": "Benji",
+        "id": "e6f9b893-51b1-51d3-afe9-9e0482cb7ac1",
+        "type": "preset",
+        "gender": "male",
+        "age": "young",
+        "pitch_hz": 139,
+        "pace_wpm": 113
+      },
+      {
+        "name": "Talia",
+        "id": "05bd642c-3e9d-55a1-aa26-43fea30a3e94",
+        "type": "preset",
+        "gender": "female",
+        "age": "middle_aged",
+        "pitch_hz": 200,
+        "pace_wpm": 94
+      },
+      {
+        "name": "Onyx",
+        "id": "8911390e-4b59-459b-ba84-19010917e1df",
+        "type": "preset",
+        "gender": "female",
+        "age": "middle_aged",
+        "pitch_hz": 193,
+        "pace_wpm": 99
+      },
+      {
+        "name": "Knox",
+        "id": "195e386a-cb61-5c1b-a53b-0e2f0669c408",
+        "type": "preset",
+        "gender": "male",
+        "age": "middle_aged",
+        "pitch_hz": 126,
+        "pace_wpm": 89,
+        "notes": "closest pitch to the sample narrator; slow - raise speech_rate"
+      },
+      {
+        "name": "Barrett",
+        "id": "d603a8cd-3fe1-55e0-9245-617a2589131e",
+        "type": "preset",
+        "gender": "male",
+        "age": "middle_aged",
+        "pitch_hz": 89,
+        "pace_wpm": 128,
+        "notes": "DEEP male voice"
+      }
+    ]
+  },
+  "image": [
+    {
+      "id": "text2image_soul_v2",
+      "credits": 0.12,
+      "image_refs": 1,
+      "aspect_9_16": true,
+      "notes": "CHEAPEST - thumbnails (one reference: Bix)"
+    },
+    {
+      "id": "z_image",
+      "credits": 0.15,
+      "image_refs": 0,
+      "notes": "no reference support"
+    },
+    {
+      "id": "seedream_5_0_flash",
+      "credits": 0.5,
+      "image_refs": 10,
+      "notes": "fallback when Bix must match several refs; style keys / keyframes"
+    },
+    {
+      "id": "nano_banana_2_lite",
+      "credits": 1,
+      "image_refs": 14
+    },
+    {
+      "id": "nano_banana",
+      "credits": 1
+    },
+    {
+      "id": "gpt_image_2",
+      "credits": 7
+    }
+  ],
+  "estimate_per_65s_episode": {
+    "seedance_2_0_mini": "65 video + ~5.6 voice (7 takes x 0.8) + 0.5 style key + 0.12 thumbnail + ~4.4 music = ~76 credits (verify video/music charges on the first episode)",
+    "minimax_h3": "130 video + ~5.6 voice + 0.5 + 0.12 + ~4.4 = ~141 credits"
+  }
+}

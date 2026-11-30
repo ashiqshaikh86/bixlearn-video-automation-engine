@@ -1,0 +1,17 @@
+[
+  {"topic_key": "most_spoken_languages", "hook_key": "most_spoken_languages_ranking", "format": "ranking", "source": "brief_skip_list"},
+  {"topic_key": "english_words_without_aeiou", "answer_key": "gym_myth_rhythm_y_as_vowel", "format": "word_puzzle", "source": "sample_2026_11_18"},
+  {"topic_key": "listen_silent_anagram", "answer_key": "listen_to_silent", "format": "word_puzzle", "source": "sample_2026_11_19"},
+  {"topic_key": "whistled_languages_silbo_gomero", "answer_key": "silbo_gomero_kuskoy", "format": "mini_story", "source": "sample_2026_11_20"},
+  {"topic_key": "comma_saves_grandma", "answer_key": "direct_address_comma", "format": "quiz", "source": "sample_2026_11_21"},
+  {"topic_key": "mandarin_ma_tones_mother_horse", "answer_key": "ma_tones", "format": "pronunciation", "source": "sample_2026_11_17"},
+  {"topic_key": "spanish_esposas_wives_handcuffs", "answer_key": "esposas_double_meaning", "format": "false_friend", "source": "sample_2026_11_22"},
+  {"topic_key": "origin_of_ok", "answer_key": "oll_korrect_1839", "format": "quiz", "source": "sample_2026_11_23"},
+  {"topic_key": "silent_b_in_debt", "answer_key": "latin_debitum_respelling", "format": "quiz", "source": "sample_2026_11_24"},
+  {"topic_key": "hindi_dadi_nani", "answer_key": "dadi_paternal_nani_maternal", "format": "quiz", "source": "sample_2026_11_25"},
+  {"topic_key": "old_meaning_of_nice", "answer_key": "nescius_foolish", "format": "quiz", "source": "sample_2026_11_26"},
+  {"topic_key": "number_bigger_remove_first_letter", "answer_key": "six_to_ix_roman_nine", "format": "word_puzzle", "source": "sample_2026_11_27"},
+  {"topic_key": "seven_to_even", "format": "word_puzzle", "source": "brief_skip_list"},
+  {"topic_key": "scent_cent_sent_sounds", "answer_key": "c_before_e_s_sound", "format": "pronunciation", "source": "sample_2026_11_28"},
+  {"topic_key": "spain_que_mono", "answer_key": "mono_cute_compliment", "format": "false_friend", "source": "sample_2026_11_29"}
+]

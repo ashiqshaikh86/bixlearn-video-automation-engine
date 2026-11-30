@@ -1,0 +1,85 @@
+{
+  "brand": "BixLearn",
+  "default_language": "Spanish",
+  "default_audience": "English-speaking beginners",
+  "default_runtime_s": 65,
+  "runtime_min_s": 60,
+  "runtime_max_s": 75,
+  "questions_per_batch": 20,
+  "output_resolution": [
+    1080,
+    1920
+  ],
+  "output_fps": 30,
+  "app": {
+    "name": "BixLearn",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.divineworld.bixlearn",
+    "link_wording": "link in bio",
+    "note": "Use only this destination. Never add tracking parameters or invent app features/offers. Describe only what the app screenshots show."
+  },
+  "assets": {
+    "bix_master": "assets/bix_master.png",
+    "bix_master_note": "Official character sheet (turnaround, expressions, palette). Identity reference for every Higgsfield video/image call.",
+    "bix_front": "assets/bix_front.png",
+    "bix_video_frames": [
+      "assets/references/bix_2d_frame_from_video.png",
+      "assets/references/bix_2d_purple.png"
+    ],
+    "thumbnail_style_ref": "assets/references/thumb_style_ref.png",
+    "app_screenshots": [
+      "assets/app/app_screenshot_01.jpg"
+    ],
+    "preset_refs": {
+      "story_explainer": [
+        "assets/references/story_explainer_2.png",
+        "assets/references/story_explainer_12.png",
+        "assets/references/story_explainer_30.png",
+        "assets/references/bix_2d_purple.png"
+      ],
+      "bold_what_if": [
+        "assets/references/bold_what_if_2.png",
+        "assets/references/bold_what_if_12.png",
+        "assets/references/bold_what_if_30.png",
+        "assets/references/bix_2d_frame_from_video.png"
+      ]
+    }
+  },
+  "higgsfield": {
+    "mcp_server_name": "higgsfield",
+    "usd_per_credit": 0.049,
+    "usd_per_credit_note": "Estimate (Plus plan: $49 / 1000 credits). Set this to your own plan's rate so cost reports are accurate.",
+    "image_model_cheapest": "text2image_soul_v2",
+    "image_model_cheapest_note": "Filled in by the engine after it lists Higgsfield image models and their credit prices (see engine/higgsfield_models.json).",
+    "video_model": "seedance_2_0_mini",
+    "video_model_note": "seedance_2_0_mini (1 credit/s, 720p) or minimax_h3 (2 credits/s, 2K) - see engine/higgsfield_models.json",
+    "voice_id": "195e386a-cb61-5c1b-a53b-0e2f0669c408",
+    "voice_type": "preset",
+    "voice_name": "Knox",
+    "music_bed": true,
+    "music_bed_note": "true = one sonilo_music instrumental per episode (~4.4 credits); false = narration only",
+    "low_balance_warning_credits": 100,
+    "confirm_above_credits": 500,
+    "confirm_above_credits_note": "If a run's estimated credits exceed this (or the current balance), the engine asks before generating.",
+    "max_retries_per_scene": 1,
+    "access": "cli",
+    "access_note": "cli = `higgsfield` command (npm @higgsfield/cli, `higgsfield auth login`) + higgsfield-ai/skills; mcp = mcp__higgsfield__* tools. Engine uses whichever is available, CLI first.",
+    "concurrency": 1,
+    "concurrency_note": "Higgsfield renders one video at a time: submit, wait for it to finish, then submit the next.",
+    "native_audio": false,
+    "native_audio_note": "Via the CLI (Higgsfield's own explainer recipe) narration is a separate seed_audio take per beat and clips are rendered silent; music is an optional single sonilo_music bed. (The website's one-click explainer bundles these, but it is not exposed to the CLI.)",
+    "narrator_voice": "Knox (Higgsfield preset voice, male, middle-aged, ~126 Hz - matches the sample-video narrator)",
+    "music_direction": "Light, playful, bouncy background music at low volume under the voice, same mood in every clip; small cartoon SFX (pops, whooshes, ding on the reveal).",
+    "speech_rate": 35,
+    "speech_rate_note": "seed_audio speech_rate for Knox: 0=89 wpm, 30=137 wpm, 50=183 wpm -> 35 ~145 wpm (target 140-150)"
+  },
+  "fonts_dir": "C:/Windows/Fonts",
+  "caption_fonts": {
+    "story_explainer": "Segoe UI Black",
+    "bold_what_if": "Arial Black"
+  },
+  "thumbnail_fonts": {
+    "headline": "C:/Windows/Fonts/ariblk.ttf",
+    "kicker": "C:/Windows/Fonts/seguibl.ttf",
+    "pill": "C:/Windows/Fonts/seguibl.ttf"
+  }
+}
